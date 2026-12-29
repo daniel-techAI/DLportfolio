@@ -106,11 +106,11 @@ ENGLISH: CvContent = {
         {
             "title": "Production Employee",
             "company": "OTTO Work Force B.V.",
-            "meta": "Netherlands | July 2026 - Present",
+            "meta": "Netherlands | July 2026 - August 2026",
             "bullets": [
-                "Work reliably in a high-volume international production environment while meeting quality, safety and productivity requirements.",
-                "Follow detailed procedures, adapt to changing shifts and responsibilities, and maintain dependable execution under time pressure.",
-                "Cooperate with colleagues from different cultural and language backgrounds.",
+                "Worked reliably in a high-volume international production environment while meeting quality, safety and productivity requirements.",
+                "Followed detailed procedures, adapted to changing shifts and responsibilities, and maintained dependable execution under time pressure.",
+                "Cooperated with colleagues from different cultural and language backgrounds.",
             ],
         },
         {
@@ -180,7 +180,7 @@ ENGLISH: CvContent = {
             "Slovak - native; Czech - professional working proficiency; English - professional working proficiency.",
         ),
     ],
-    "footer": "Daniel Laky | CV | Updated August 2026",
+    "footer": "Daniel Laky | CV | Updated December 2026",
     "title": "Daniel Laky - Remote Roles CV",
     "subject": "Customer support, operations, sales support, e-commerce and digital coordination CV",
 }
@@ -215,11 +215,11 @@ SLOVAK: CvContent = {
         {
             "title": "Pracovník vo výrobe",
             "company": "OTTO Work Force B.V.",
-            "meta": "Holandsko | júl 2026 - súčasnosť",
+            "meta": "Holandsko | júl 2026 - august 2026",
             "bullets": [
-                "Spoľahlivo pracuje v medzinárodnom výrobnom prostredí s vysokým objemom produkcie pri plnení požiadaviek na kvalitu, bezpečnosť a produktivitu.",
-                "Dodržiava podrobné pracovné postupy, prispôsobuje sa zmenám smien a zodpovedností a udržiava spoľahlivý výkon pod časovým tlakom.",
-                "Spolupracuje s kolegami z rôznych kultúrnych a jazykových prostredí.",
+                "Spoľahlivo pracoval v medzinárodnom výrobnom prostredí s vysokým objemom produkcie pri plnení požiadaviek na kvalitu, bezpečnosť a produktivitu.",
+                "Dodržiaval podrobné pracovné postupy, prispôsoboval sa zmenám smien a zodpovedností a udržiaval spoľahlivý výkon pod časovým tlakom.",
+                "Spolupracoval s kolegami z rôznych kultúrnych a jazykových prostredí.",
             ],
         },
         {
@@ -289,7 +289,7 @@ SLOVAK: CvContent = {
             "Slovenčina - materinský jazyk; čeština - profesionálna pracovná úroveň; angličtina - profesionálna pracovná úroveň.",
         ),
     ],
-    "footer": "Daniel Laky | CV | Aktualizované: august 2026",
+    "footer": "Daniel Laky | CV | Aktualizované: december 2026",
     "title": "Daniel Laky - Životopis v slovenčine",
     "subject": "Životopis pre pozície v zákazníckej podpore, operatíve a digitálnych projektoch",
 }
@@ -312,6 +312,11 @@ def register_fonts() -> None:
             Path("/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf"),
             Path("/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"),
             Path("/usr/share/fonts/truetype/liberation2/LiberationSans-Italic.ttf"),
+        ),
+        (
+            Path("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"),
+            Path("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"),
+            Path("/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"),
         ),
         (
             reportlab_fonts / "Vera.ttf",

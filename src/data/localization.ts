@@ -497,6 +497,14 @@ const slovakText: Readonly<Record<string, string>> = {
     "Silné stránky preukázané prácou so zákazníkmi, v medzinárodnej výrobe a na nezávislých projektoch.",
   "A high-volume production role requiring dependable execution, quality awareness and cooperation in an international team.":
     "Práca vo vysokoobjemovej výrobe vyžadujúca spoľahlivú realizáciu, dôraz na kvalitu a spoluprácu v medzinárodnom tíme.",
+  "Worked reliably in a high-volume production environment while meeting quality, safety and productivity requirements.":
+    "Spoľahlivo pracoval vo vysokoobjemovej výrobe pri plnení požiadaviek na kvalitu, bezpečnosť a produktivitu.",
+  "Adapted to changing shifts, responsibilities and international team structures.":
+    "Prispôsoboval sa zmenám smien, zodpovedností a štruktúr medzinárodných tímov.",
+  "Followed detailed procedures and maintained reliability under time pressure.":
+    "Dodržiaval podrobné postupy a pracoval spoľahlivo aj pod časovým tlakom.",
+  "Communicated and cooperated with colleagues from different cultural and language backgrounds.":
+    "Komunikoval a spolupracoval s kolegami z rôznych kultúrnych a jazykových prostredí.",
   "A customer-facing retail role combining sales support, product communication and daily store operations.":
     "Maloobchodná práca so zákazníkmi prepájajúca podporu predaja, komunikáciu o produktoch a každodennú prevádzku predajne.",
   "Secondary vocational education focused on hospitality, service and practical operations.":

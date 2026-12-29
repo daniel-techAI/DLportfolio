@@ -571,11 +571,11 @@ const experienceNodes = [
     descriptor: "OTTO Work Force B.V. · Netherlands",
     kind: "timeline",
     icon: "building-2",
-    status: "current",
+    status: "completed",
     meta: {
       company: "OTTO Work Force B.V.",
       location: "Netherlands",
-      dates: "July 2026 – Present",
+      dates: "July 2026 – August 2026",
       layoutWeight: 1.2,
     },
     detail: detail(
@@ -583,18 +583,18 @@ const experienceNodes = [
       "A high-volume production role requiring dependable execution, quality awareness and cooperation in an international team.",
       {
         subtitle: "OTTO Work Force B.V.",
-        dates: "July 2026 – Present",
+        dates: "July 2026 – August 2026",
         location: "Netherlands",
-        status: "current",
+        status: "completed",
         sections: [
           {
             id: "otto-responsibilities",
             title: "Responsibilities",
             items: [
-              "Work reliably in a high-volume production environment while meeting quality, safety and productivity requirements.",
-              "Adapt to changing shifts, responsibilities and international team structures.",
-              "Follow detailed procedures and maintain reliability under time pressure.",
-              "Communicate and cooperate with colleagues from different cultural and language backgrounds.",
+              "Worked reliably in a high-volume production environment while meeting quality, safety and productivity requirements.",
+              "Adapted to changing shifts, responsibilities and international team structures.",
+              "Followed detailed procedures and maintained reliability under time pressure.",
+              "Communicated and cooperated with colleagues from different cultural and language backgrounds.",
             ],
           },
           {
